@@ -18,7 +18,7 @@
 
 I'm an indie developer building websites, PWAs, browser tools and Android apps.
 
-AI supports much of the implementation. I define the product scope and requirements,
+The code in my projects is written entirely with AI. I define the product scope and requirements,
 direct the work, review the working result, run the checks and maintain what I publish.
 
 ---
