@@ -71,7 +71,7 @@ direct the work, review the working result, run the checks and maintain what I p
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>Inkover</h3>
       <a href="https://inkover.pages.dev"><img src="assets/inkover.webp" alt="Inkover showing an invented letter with names, addresses and codes covered in black, beside the list of data found" width="100%"></a>
       <p>An installable app that covers personal data in PDF, Word and text documents, entirely on the device.</p>
@@ -81,6 +81,7 @@ direct the work, review the working result, run the checks and maintain what I p
         <a href="https://github.com/aledtr77/inkover"><img src="assets/actions/view-source.svg" alt="View the Inkover source code" height="34"></a>
       </p>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
